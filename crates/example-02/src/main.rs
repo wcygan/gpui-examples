@@ -27,9 +27,11 @@ fn main() {
                 window_bounds: Some(WindowBounds::Windowed(bounds)),
                 ..Default::default()
             },
-            |_, cx| cx.new(|_| ExampleView {
-                label: SharedString::from("example-02"),
-            }),
+            |_, cx| {
+                cx.new(|_| ExampleView {
+                    label: SharedString::from("example-02"),
+                })
+            },
         )
         .unwrap();
     });
