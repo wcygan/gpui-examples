@@ -5,8 +5,8 @@ use std::path::{Path, PathBuf};
 use anyhow::Context as _;
 use gpui::{
     actions, div, prelude::*, px, rgb, rgba, size, white, App, Application, AsyncApp, Bounds,
-    Context, CursorStyle, Entity, FontWeight, KeyBinding, MouseButton, MouseUpEvent, WeakEntity,
-    Window, WindowBounds, WindowOptions,
+    Context, CursorStyle, Entity, FontWeight, KeyBinding, MouseButton, MouseUpEvent,
+    StatefulInteractiveElement, WeakEntity, Window, WindowBounds, WindowOptions,
 };
 use grep::{
     regex::RegexMatcherBuilder,
@@ -241,6 +241,8 @@ impl Render for RipgrepExample {
             .child(
                 div()
                     .flex_1()
+                    .id("results-panel")
+                    .overflow_y_scroll()
                     .border_1()
                     .border_color(rgba(0xffffff15))
                     .rounded(px(6.))
