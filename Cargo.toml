@@ -1,6 +1,7 @@
 [workspace]
 members = [
     "crates/example-01",
+    "crates/example-02",
 ]
 
 resolver = "2"
