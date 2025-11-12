@@ -1,0 +1,10 @@
+[workspace]
+members = [
+    "crates/example-01",
+]
+
+resolver = "2"
+
+[workspace.dependencies]
+gpui = "0.2.2"
+gpui-component = "0.4.0-preview1"
